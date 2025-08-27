@@ -1,0 +1,195 @@
+body {
+    background-color: #fff8f0;
+}
+* {
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: "IBM Plex Sans Arabic", sans-serif;
+    outline: none; border: none;
+    text-transform: capitalize;
+    transition: .2s linear;
+}
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+}
+section {
+    padding: 2rem 9%;
+}
+.heading {
+    text-align: center;
+    font-size: 2rem;
+    color: #06a77d;
+    padding: 1rem;
+    margin: 1rem 0;
+    background: #06a77c1f;
+}
+.heading span {
+    font-family: "Roboto Condensed", sans-serif;
+    color: #06a77d;
+}
+
+
+
+.search-box {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.search-input {
+  padding: 10px;
+  width: 250px;
+  max-width: 80%;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+  text-align: right;
+}
+
+
+
+
+.products .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+.products .box-container .box {
+    flex: 1 1 30rem;
+    box-shadow: 0 .5rem 1rem #f2eae1;
+    border-radius: .5rem;
+    position: relative;
+    border: .1rem solid #00000000;
+    
+}
+.products .box-container .box .discount {
+    position: absolute;
+    top: 1rem; left: 1rem;
+    padding: .1rem 1rem;
+    font-size: 2rem;
+    font-family: "Oswald", sans-serif;
+    color: #e63946;
+    background: #e6394712;
+    z-index: 1;
+    border-radius: .5rem;
+}
+.products .box-container .box .image {
+    position: relative;
+    text-align: center;
+    padding: 2rem;
+    overflow: hidden;
+}
+.products .box-container .box .image img {
+    height: 25rem;
+    object-fit: cover;
+}
+.products .box-container .box:hover .image img {
+    transform: scale(1.1);
+}
+.products .box-container .box .image .icons {
+    position: absolute;
+    bottom: -7rem; left: 0; right: 0;
+    display: flex;
+}
+.products .box-container .box:hover .image .icons {
+    bottom: 0;
+}
+.products .box-container .box .image .icons a {
+    height: 5rem;
+    line-height: 5rem;
+    font-size: 2rem;
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: bold;
+    width: 50%;
+    text-decoration: none;
+    background: #06a77d;
+    color: #fff8f0;
+}
+.products .box-container .box .image .icons .cart-btn {
+    border-left: .1rem solid #00000000;
+    border-right: .1rem solid #00000000;
+    width: 100%;
+}
+.products .box-container .box .image .icons a:hover {
+    background: #037c5b;
+}
+.products .box-container .box .content {
+    padding: 1rem;
+    text-align: center;
+}
+.products .box-container .box .content h3 {
+    font-size: 2rem;
+    font-family: "Roboto Condensed", sans-serif;
+    color: #000000;
+}
+.products .box-container .box .content .price {
+    font-size: 2.5rem;
+    font-family: "Oswald", sans-serif;
+    color: #000000;
+    font-weight: bolder;
+    padding-top: 1rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.about .row {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    padding: 2rem 0;
+    padding-bottom: 3rem;
+}
+.about .row .video-container {
+    margin-top: 1rem;
+    flex: 1 1 40rem;
+    position: relative;
+}
+.about .row .video-container video {
+    width: 100%;
+    border-radius: .5rem;
+    height: 100%;
+    object-fit: cover;
+}
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background: #037c5c44;
+    color: #037c5b;
+    padding: 1rem 2.5rem;
+    cursor: pointer;
+    font-size: 2rem;
+}
+.btn:hover {
+background: var(--pink);
+}
+
+
+
+
+.about .credit {
+    font-family: "Oswald", sans-serif;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 0.50rem;
+    padding-top: 1rem;
+    font-size: 1rem;
+    color: #000000;
+    border-top: .1rem solid #e63946;
+}
